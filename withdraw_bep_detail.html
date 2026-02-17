@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="ko">
+    <head>
+        <meta charset="UTF-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0">
+        <meta name="format-detection" content="telephone=no, address=no, email=no">
+        <title>MoneySwap</title>
+        <link href="./assets/css/common.css" rel="stylesheet">
+        <link href="./assets/css/common_responsive.css" rel="stylesheet">
+        <link href="./assets/css/style.css" rel="stylesheet">
+        <link href="./assets/css/responsive.css" rel="stylesheet">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="crossorigin">
+        <link href="https://fonts.googleapis.com/css2?family=Carter+One&family=Roboto:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+        <link rel="shortcut icon" href="./assets/icon/favicon.ico" type="image/x-icon"/>
+    </head>
+    <body>
+        <div class="loading">
+            <div class="loading_box">
+                <span></span>
+                <p>MoneySwap</p>
+            </div>
+        </div><!--//loading-->
+        
+        <header class="black blue">
+            <nav>
+                <a href="#" class="header-prev"></a>
+                <h2>Withdraw</h2>
+                <a href="#" class="header-menu"></a>
+            </nav>
+        </header><!--//header-->
+
+        <section class="menu-warp">
+            <article class="menu-op"></article>
+            <article class="menu-box">
+                <h2>MoneySwap</h2>
+                <ul>
+                    <li><a href="./main.html">Home</a></li>
+                    <li><a href="./deposit_list.html">Deposit</a></li>
+                    <li><a href="./swap_list.html">Swap</a></li>
+                    <li><a href="./vote_choice.html">Vote</a></li>
+                    <li><a href="./notice.html">Notice</a></li>
+                    <li><a href="./mypage.html" class="active">MyPage</a></li>
+                </ul>
+                <p>&copy; Copyright Moneyswap.<br>All rights reserved.</p>
+            </article>
+        </section><!--//menu-warp-->
+
+        <form action="" autocomplete="off" class="wrap bg-blue box-ft" onkeypress="return enterBrakey(event)">
+            <section class="box-lr">
+                <article class="box-t">
+                    <div class="card_box">
+                        <h3>Withdraw BEP20 MSWAP</h3>
+                        <p>
+                            You must enter the quantity and wallet address when BEP20 withdrawing.<br>
+                            The maximum withdrawal quantity can be even the balance quantity you have.
+                        </p>
+                    </div><!--//card_box-->
+                </article>
+
+                <article class="box-tb">
+                    <div class="token_detail">
+                        <h2>Amount to <span class="c-yellow">BEP20</span> Withdraw</h2>
+                        <div class="token_dItem">
+                            <nav>
+                                <div class="form-group form-num amount">
+                                    <input type="text" placeholder="0" maxlength="15">
+                                </div>
+                                <p>
+                                    <img src="./assets/img/coin/mswap.png" alt="토큰심볼">
+                                    <span>MSWAP</span>
+                                </p>
+                            </nav>
+                            <p>Balance：<span class="bal_from">6,294,000</span></p>
+                        </div>
+                        <div class="form-group wallet_addr">
+                            <input type="text" placeholder="Wallet Address">
+                            <p class="form-txt">Please input your wallet address.</p>
+                        </div>
+                        <div class="form-group wallet_psw">
+                            <input type="password" placeholder="Wallet Password">
+                            <span class="form-view"></span>
+                        </div>
+                        <button type="button" class="btn">Please Certify</button>
+                    </div><!--//token_detail-->
+                </article>
+
+                <article class="box-tb certify_box pt-0">
+                    <div class="form-box">
+                        <h3>Certify Code<p>Please check your email verification code and OTP number.</p></h3>
+                        <div class="form-group certify_num">
+                            <input type="text" placeholder="Certify Number" maxlength="30">
+                            <p class="form-txt">Enter the Certify Number (<span id="timeset">03:45</span>)</p>
+                        </div>
+                        <div class="form-group form-num certify_otp">
+                            <input type="text" placeholder="OTP Number" maxlength="6">
+                        </div>
+                        <script src="https://www.google.com/recaptcha/api.js"></script>
+                        <div class="g-wrap">
+                            <div class="g-box">
+                                <div class="g-recaptcha" style="transform-origin: left top;" data-sitekey="6Lc6nQAVAAAAAE734MfFK-KwAaxR5QDbjoVgcuZa"></div>
+                            </div>
+                        </div><!--//g-wrap-->
+                        <button type="button" class="btn confirm-open">Deposit Tokens</button>
+                    </div>
+                </article><!--//certify_box-->
+            </section>
+
+            <!-- error -->
+            <section class="error-wrap">
+                <article class="error-box">
+                    <button type="button" class="close"></button>
+                    <span></span>
+                    <h2>Error!</h2>
+                    <div>
+                        <p>omething went wrong! something went wrong!</p>
+                    </div>
+                    <button type="button" class="try">Try Again</button>
+                </article>
+            </section><!--//error-wrap-->
+
+            <!-- confirm -->
+            <section class="confirm-wrap">
+                <article class="confirm-box pass">
+                    <span></span>
+                    <h2>Please Check!</h2>
+                    <p>Is the information you entered a definite input value?</p>
+                    <div class="confirm-btn">
+                        <button type="button" class="confirm-cancel">Cancel</button>
+                        <button type="button" class="confirm-done">Done</button>
+                    </div>
+                </article>
+
+                <article class="confirm-box gate">
+                    <span class="warning"></span>
+                    <h2>Check Again!</h2>
+                    <p></p>
+                    <div class="confirm-btn full">
+                        <span class="confirm-done">Done</span>
+                    </div>
+                </article>
+            </section><!--//error-wrap-->
+        </form>
+    </body>
+
+    <script src="./assets/js/jquery-3.6.0.min.js"></script>
+    <script src="./assets/js/jquery-migrate-1.4.1.min.js"></script>
+    <script src="./assets/js/common.js"></script>
+    <script>
+        $(function(){
+            //수량 입력
+            $(".amount input").on("input", function(){
+                var amount = $(this).val();
+                var bal_from = comaMinus($(".bal_from").text());
+                if(amount == "") {
+                    $(".fee_gom2").text(0);
+                } else {
+                    if(parseInt(amount) > bal_from) {
+                        amount = bal_from
+                        $(this).val(amount);
+                    }
+                }
+            });
+
+            //submit 유효성 검사
+            $(".token_detail").on("click", ".btn", function(){
+                confirmOpen();
+                showGate();
+                var is_token = true;
+                $(".token_detail input").each(function(){
+                    if($(this).parents().hasClass("amount")) {
+                        //토큰 수량
+                        if($(this).val() == "") {
+                            $(".gate p").html("Please enter an Amount to Swap");
+                            return is_token = false;
+                        }
+                    } else if($(this).parents().hasClass("wallet_addr")) {
+                        //출금 주소
+                        if($(this).val() == ""){
+                            $(".gate p").html("Please enter an Wallet Address");
+                            return is_token = false;
+                        }
+                    } else if($(this).parents().hasClass("wallet_psw")) {
+                        //지갑 비밀번호
+                        if($(this).val() == ""){
+                            $(".gate p").html("Please enter an Wallet Password");
+                            return is_token = false;
+                        } else {
+                            if($(this).val().length < 8) {
+                                $(".gate p").html("Please enter Wallet Password 8 digit");
+                                return is_token = false;
+                            }
+                        }
+                    }
+                });
+                if(is_token) {
+                    $(".gate p").html("Send verification code (E-mail)");
+                    $(this).slideUp(300);
+                    $(".certify_box").slideDown(300);
+                    $("html, body").animate({scrollTop: $(document).height()}, 500);
+                }
+            });
+        });
+    </script>
+</html>

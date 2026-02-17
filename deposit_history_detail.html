@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="ko">
+    <head>
+        <meta charset="UTF-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0">
+        <meta name="format-detection" content="telephone=no, address=no, email=no">
+        <title>MoneySwap</title>
+        <link href="./assets/css/common.css" rel="stylesheet">
+        <link href="./assets/css/common_responsive.css" rel="stylesheet">
+        <link href="./assets/css/style.css" rel="stylesheet">
+        <link href="./assets/css/responsive.css" rel="stylesheet">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="crossorigin">
+        <link href="https://fonts.googleapis.com/css2?family=Carter+One&family=Roboto:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+        <link rel="shortcut icon" href="./assets/icon/favicon.ico" type="image/x-icon"/>
+    </head>
+    <body>
+        <div class="loading">
+            <div class="loading_box">
+                <span></span>
+                <p>MoneySwap</p>
+            </div>
+        </div><!--//loading-->
+        
+         <main class="bg-F5 box-ftb pt-0">
+            <section class="box-t">
+                <article class="box-lr">
+                    <div class="ms_tit">
+                        <h3>#Deposit Detail</h3>
+                        <p>
+                            <img src="./assets/img/coin/wmbl.png" alt="토큰심볼">
+                            <span>WMBL</span>
+                        </p>
+                    </div><!--//ms_tit-->
+
+                    <ul class="ms_list line">
+                        <li>
+                            <p>Deposit Date</p>
+                            <p class="t-bold">2021-07-22 17:40:58</p>
+                        </li>
+                        <li>
+                            <p>Deposit Token</p>
+                            <p>wmbl</p>
+                        </li>
+                        <li>
+                            <p>Deposit Amount</p>
+                            <p>482,000 WMBL</p>
+                        </li>
+                        <li>
+                            <p>Deposit Status</p>
+                            <p>Processing</p>
+                        </li>
+                        <li>
+                            <p>Deposit Termination</p>
+                            <!-- 예금 해지 안한 경우 -->
+                            <p class="t-medi c-777">No Termination</p>
+
+                            <!-- 
+                                예금 해지한 경우
+                                <p class="t-medi c-red">Terminated</p>
+                            -->
+                        </li>
+                        <li>
+                            <p>Network</p>
+                            <p class="c-yellow t-medi">[BSC] BEP20</p>
+                        </li>
+                    </ul><!--//ms_list-->
+
+                    <ul class="ms_list line">
+                        <li>
+                            <p>Next Reward<a href="#" class="ms_refresh"></a></p>
+                            <!-- 다음 이자를 받을 수 있는 경우 -->
+                            <p class="t-bold">2021-07-22 17:40:58</p>
+
+                            <!-- 
+                                다음 이자를 받을 수 없은 경우 (예금 해지한 경우)
+                                <p class="t-bold">-</p>
+                            -->
+                        </li>
+                        <li>
+                            <p>Reward Count</p>
+                            <p>9</p>
+                        </li>
+                    </ul><!--//ms_list-->
+                    <p class="deposit_receive">
+                        <!-- Receive 하지 않은 경우 -->
+                        <span>Do you want to receive the token?</span>
+                        <a href="./receive_detail.html"># Token Receive</a>
+
+                        <!-- 
+                            Receive 한 경우  (예금 해지한 경우) 
+                            <span>You have already received the token.</span>
+                            <a href="#" class="c-red"># Already Receive</a>
+                        -->
+                    </p>
+                </article>
+            </section>
+
+            <div class="btn-box btn-half">
+                <a href="./deposit_history.html" class="btn btn-light">Deposit History</a>
+                <a href="./reward_history.html" class="btn">Reward History</a>
+            </div><!--//btn-box-->
+        </main>
+
+        <!-- confirm -->
+        <section class="confirm-wrap">
+            <article class="confirm-box gate">
+                <span class="warning"></span>
+                <h2>Check Again!</h2>
+                <p></p>
+                <div class="confirm-btn full">
+                    <span class="confirm-done">Done</span>
+                </div>
+            </article>
+        </section><!--//error-wrap-->
+    </body>
+
+    <script src="./assets/js/jquery-3.6.0.min.js"></script>
+    <script src="./assets/js/jquery-migrate-1.4.1.min.js"></script>
+    <script src="./assets/js/common.js"></script>
+</html>

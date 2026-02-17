@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="ko">
+    <head>
+        <meta charset="UTF-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0">
+        <meta name="format-detection" content="telephone=no, address=no, email=no">
+        <title>MoneySwap</title>
+        <link href="./assets/css/common.css" rel="stylesheet">
+        <link href="./assets/css/common_responsive.css" rel="stylesheet">
+        <link href="./assets/css/style.css" rel="stylesheet">
+        <link href="./assets/css/responsive.css" rel="stylesheet">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="crossorigin">
+        <link href="https://fonts.googleapis.com/css2?family=Carter+One&family=Roboto:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+        <link rel="shortcut icon" href="./assets/icon/favicon.ico" type="image/x-icon"/>
+    </head>
+    <body>
+        <div class="loading">
+            <div class="loading_box">
+                <span></span>
+                <p>MoneySwap</p>
+            </div>
+        </div><!--//loading-->
+        
+        <main class="bg-F5 swap_Hdetail">
+            <section class="swap_from">
+                <div class="ms_tit">
+                    <h3>#Swap From Token</h3>
+                    <p>
+                        <img src="./assets/img/coin/gom2.png" alt="토큰심볼">
+                        <span>GOM2</span>
+                    </p>
+                    <h4 class="c-red">※ Additional 1 TX FEE(ETH) fees are incurred.</h4>
+                </div><!--//ms_tit-->
+
+                <ul class="ms_list line">
+                    <li>
+                        <p>Swap From Token</p>
+                        <p>GOM2</p>
+                    </li>
+                    <li>
+                        <p>From Amount</p>
+                        <p>893,000</p>
+                    </li>
+                    <li>
+                        <p>From Tx Hash <span class="ms_btn copyBtn">Copy</span></p>
+                        <p class="ms_short addr">012800CHJQ0CH13021NCCJ9J2FG029FDJQ90NVC90VN239NF</p>
+                        <span class="ms_bubble copyText"></span>
+                    </li>
+                </ul><!--//ms_list-->
+
+                <ul class="ms_list line">
+                    <li>
+                        <p>Fee Status</p>
+                        <p class="t-bold">Done</p>
+                    </li>
+                    <li>
+                        <p>Fee Tx Hash <span class="ms_btn copyBtn">Copy</span></p>
+                        <p class="ms_short addr">907956J905HJ440G93HG0394HG394HG039HG903654K6H690</p>
+                        <span class="ms_bubble copyText"></span>
+                    </li>
+                    <li>
+                        <p>Total Fee</p>
+                        <p>300,038 GOM2</p>
+                    </li>
+                    <li>
+                        <p>Application date</p>
+                        <p>2021.02.25 15:27:32</p>
+                    </li>
+                </ul><!--//ms_list-->
+            </section><!--//swap_from-->
+
+            <section class="swap_to">
+                <div class="ms_tit">
+                    <h3>#Swap To Token</h3>
+                    <p>
+                        <img src="./assets/img/coin/mswap.png" alt="토큰심볼">
+                        <span>MSWAP</span>
+                    </p>
+                    <h4 class="c-red">※ Additional 1 TX FEE(ETH) fees are incurred.</h4>
+                </div><!--//ms_tit-->
+
+                <ul class="ms_list line">
+                    <li>
+                        <p>Swap To Token</p>
+                        <p>MSWAP</p>
+                    </li>
+                    <li>
+                        <p>To Amount</p>
+                        <p>29,000</p>
+                    </li>
+                    <li>
+                        <p>To Tx Hash <span class="ms_btn copyBtn">Copy</span></p>
+                        <p class="ms_short addr">BV67V6V6C782837VC378V1256VX8271RH7DG218V71D8712E</p>
+                        <span class="ms_bubble copyText"></span>
+                    </li>
+                </ul><!--//ms_list-->
+
+                <ul class="ms_list line">
+                    <li>
+                        <p>Fee Status</p>
+                        <p class="t-bold">Done</p>
+                    </li>
+                    <li>
+                        <p>Fee Tx Hash <span class="ms_btn copyBtn">Copy</span></p>
+                        <p class="ms_short addr">1023912J091JD1902JD019JD0921JD0219HC18HD1802HD02</p>
+                        <span class="ms_bubble copyText"></span>
+                    </li>
+                    <li>
+                        <p>Total Fee</p>
+                        <p>721,390,493 MSWAP</p>
+                    </li>
+                    <li>
+                        <p>Application date</p>
+                        <p>2021.11.08 22:09:11</p>
+                    </li>
+                </ul><!--//ms_list-->
+            </section><!--//swap_to-->
+
+            <div class="bg-F5 swap_dot">
+                <p>
+                    <span class="active"></span>
+                    <span></span>
+                </p>
+                <h3>Can move through dot clicks or L / R swipe.</h3>
+                <a href="./swap_history_swap.html" class="btn">Done</a>
+            </div><!--//swap_dot-->
+        </main><!--//swap_Hdetail-->
+
+        <!-- confirm -->
+        <section class="confirm-wrap">
+            <article class="confirm-box gate">
+                <span class="warning"></span>
+                <h2>Check Again!</h2>
+                <p></p>
+                <div class="confirm-btn full">
+                    <span class="confirm-done">Done</span>
+                </div>
+            </article>
+        </section><!--//error-wrap-->
+    </body>
+
+    <script src="./assets/js/jquery-3.6.0.min.js"></script>
+    <script src="./assets/js/jquery-migrate-1.4.1.min.js"></script>
+    <script src="./assets/js/common.js"></script>
+    <script>
+        $(function(){
+            //도트 slide
+            $(".swap_dot").on("click", "span", function(){
+                $(".swap_dot span").removeClass("active");
+                $(this).addClass("active");
+                var idx = $(this).index();
+                if(idx == 1) {
+                    $(".swap_Hdetail section").animate({right: "100%"}, 300);
+                } else if(idx == 0) {
+                    $(".swap_Hdetail section").animate({right: "0"}, 300);
+                }
+            });
+
+            //좌우 swipe
+            var startX, startY, endX;
+            $(".swap_Hdetail").bind("touchstart", function(e){
+                //시작점
+                startX = event.changedTouches[0].screenX;
+                startY = event.changedTouches[0].screenY;
+            });
+            
+            $(".swap_Hdetail section").bind("touchend", function(e){
+                //종료점
+                endX = event.changedTouches[0].screenX;
+                if(startX - 40 > endX) {
+                    //왼쪽
+                    $(".swap_Hdetail section").animate({right: "100%"}, 300);
+                    $(".swap_dot span").removeClass("active");
+                    $(".swap_dot span").eq(1).addClass("active");
+                }
+                if(startX + 40 < endX) {
+                    //오른쪽
+                    $(".swap_Hdetail section").animate({right: "0"}, 300);
+                    $(".swap_dot span").removeClass("active");
+                    $(".swap_dot span").eq(0).addClass("active");
+                }
+            });
+        });
+    </script>
+</html>

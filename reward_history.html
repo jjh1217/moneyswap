@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="ko">
+    <head>
+        <meta charset="UTF-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0">
+        <meta name="format-detection" content="telephone=no, address=no, email=no">
+        <title>MoneySwap</title>
+        <link href="./assets/css/common.css" rel="stylesheet">
+        <link href="./assets/css/common_responsive.css" rel="stylesheet">
+        <link href="./assets/css/style.css" rel="stylesheet">
+        <link href="./assets/css/responsive.css" rel="stylesheet">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="crossorigin">
+        <link href="https://fonts.googleapis.com/css2?family=Carter+One&family=Roboto:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+        <link rel="shortcut icon" href="./assets/icon/favicon.ico" type="image/x-icon"/>
+    </head>
+    <body>
+        <div class="loading">
+            <div class="loading_box">
+                <span></span>
+                <p>MoneySwap</p>
+            </div>
+        </div><!--//loading-->
+        
+        <header class="black blue">
+            <nav>
+                <a href="#" class="header-prev"></a>
+                <h2>Reward</h2>
+                <a href="#" class="header-menu"></a>
+            </nav>
+        </header><!--//header-->
+
+        <section class="menu-warp">
+            <article class="menu-op"></article>
+            <article class="menu-box">
+                <h2>MoneySwap</h2>
+                <ul>
+                    <li><a href="./main.html">Home</a></li>
+                    <li><a href="./deposit_list.html">Deposit</a></li>
+                    <li><a href="./swap_list.html">Swap</a></li>
+                    <li><a href="./vote_choice.html">Vote</a></li>
+                    <li><a href="./notice.html">Notice</a></li>
+                    <li><a href="./mypage.html" class="active">MyPage</a></li>
+                </ul>
+                <p>&copy; Copyright Moneyswap.<br>All rights reserved.</p>
+            </article>
+        </section><!--//menu-warp-->
+
+        <main class="wrap bg-blue box-ft">
+            <section class="box-lr">
+                <article class="box-t">
+                    <div class="card_box">
+                        <h3>Reward History</h3>
+                        <p>
+                            This is a list of interest payments.<br>
+                            Please press the "Deposit" button to see the details of the deposit of the interest.
+                        </p>
+                    </div><!--//card_box-->
+                </article>
+
+                <article class="box-tb">
+                    <div class="tab_box radius">
+                        <ul class="board_filter">
+                            <li>
+                                <h2>
+                                    <p>Total <span>33</span></p>
+                                    <a href="#" class="refresh"></a>
+                                </h2>
+                            </li>
+                        </ul><!--//board_filter-->
+
+                        <ul class="reward_history">
+                            <li>
+                                <h4>Reward Amount</h4>
+                                <h3>
+                                    <p>90,835,677</p>
+                                    <span>MSWAP</span>
+                                </h3>
+                                <div>
+                                    <p>
+                                        <span>Network</span>
+                                        <span class="c-blue">ERC20</span>
+                                    </p>
+                                    <p>
+                                        <span>Reward Date</span>
+                                        <span>2021.09.27</span>
+                                    </p>
+                                    <p>
+                                        <span>Reward Count</span>
+                                        <span>11</span>
+                                    </p>
+                                    <p>
+                                        <span>Reward Rate</span>
+                                        <span>1.028%</span>
+                                    </p>
+                                    <p>
+                                        <span>Confirm Deposit</span>
+                                        <a href="./deposit_detail.html">Deposit</a>
+                                    </p>
+                                </div>
+                            </li>
+                            <li>
+                                <h4>Reward Amount</h4>
+                                <h3>
+                                    <p>14,900</p>
+                                    <span>MSWAP</span>
+                                </h3>
+                                <div>
+                                    <p>
+                                        <span>Network</span>
+                                        <span class="c-yellow">BEP20</span>
+                                    </p>
+                                    <p>
+                                        <span>Reward Date</span>
+                                        <span>2021.03.05</span>
+                                    </p>
+                                    <p>
+                                        <span>Reward Count</span>
+                                        <span>8</span>
+                                    </p>
+                                    <p>
+                                        <span>Reward Rate</span>
+                                        <span>0.874%</span>
+                                    </p>
+                                    <p>
+                                        <span>Confirm Deposit</span>
+                                        <a href="./deposit_detail.html">Deposit</a>
+                                    </p>
+                                </div>
+                            </li>
+                        </ul><!--//reward_history-->
+
+                        <!-- 
+                            내역이 없는 경우
+                            board_list
+                            page-box 숨기고 보여주기
+                            
+                            <div class="board_listNone">
+                                <span></span>
+                                <h3>No History!</h3>
+                                <p>No registered Reward history.</p>
+                            </div> 
+                        -->
+                        
+                        <ol class="page-box">
+                            <li><a href="#" class="page-icon page-first">맨 처음 페이지로 가기</a></li>
+                            <li><a href="#" class="page-icon page-prev">이전 페이지로 가기</a></li>
+                            <li><a href="#" class="active">1</a></li>
+                            <li><a href="#">2</a></li>
+                            <li><a href="#">3</a></li>
+                            <li><a href="#">4</a></li>
+                            <li><a href="#">5</a></li>
+                            <li><a href="#" class="page-icon page-next">다음 페이지로 가기</a></li>
+                            <li><a href="#" class="page-icon page-last">맨 끝 페이지로 가기</a></li>
+                        </ol><!--//page-box-->
+                    </div>
+                </article>
+            </section>
+        </main>
+    </body>
+
+    <script src="./assets/js/jquery-3.6.0.min.js"></script>
+    <script src="./assets/js/jquery-migrate-1.4.1.min.js"></script>
+    <script src="./assets/js/common.js"></script>
+</html>

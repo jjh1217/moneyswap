@@ -1,0 +1,5 @@
+<svg id="user_main" xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+  <path id="패스_91" data-name="패스 91" d="M0,0H128V128H0Z" fill="none"/>
+  <circle id="타원_25" data-name="타원 25" cx="21.3" cy="21.3" r="21.3" transform="translate(42.7 16)" fill="none" stroke="#1f4392" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="7.333" stroke-width="5"/>
+  <path id="패스_92" data-name="패스 92" d="M32,112V101.3A21.382,21.382,0,0,1,53.3,80H74.6A21.4,21.4,0,0,1,96,101.3V112" fill="none" stroke="#1f4392" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="7.333" stroke-width="5"/>
+</svg>

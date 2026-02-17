@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="ko">
+    <head>
+        <meta charset="UTF-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0">
+        <meta name="format-detection" content="telephone=no, address=no, email=no">
+        <title>MoneySwap</title>
+        <link href="./assets/css/common.css" rel="stylesheet">
+        <link href="./assets/css/common_responsive.css" rel="stylesheet">
+        <link href="./assets/css/style.css" rel="stylesheet">
+        <link href="./assets/css/responsive.css" rel="stylesheet">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="crossorigin">
+        <link href="https://fonts.googleapis.com/css2?family=Carter+One&family=Roboto:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+        <link rel="shortcut icon" href="./assets/icon/favicon.ico" type="image/x-icon"/>
+    </head>
+    <body>
+        <div class="loading">
+            <div class="loading_box">
+                <span></span>
+                <p>MoneySwap</p>
+            </div>
+        </div><!--//loading-->
+        
+        <header class="black blue">
+            <nav>
+                <a href="#" class="header-prev"></a>
+                <h2>Deposit</h2>
+                <a href="#" class="header-menu"></a>
+            </nav>
+        </header><!--//header-->
+
+        <section class="menu-warp">
+            <article class="menu-op"></article>
+            <article class="menu-box">
+                <h2>MoneySwap</h2>
+                <ul>
+                    <li><a href="./main.html">Home</a></li>
+                    <li><a href="./deposit_list.html" class="active">Deposit</a></li>
+                    <li><a href="./swap_list.html">Swap</a></li>
+                    <li><a href="./vote_choice.html">Vote</a></li>
+                    <li><a href="./notice.html">Notice</a></li>
+                    <li><a href="./mypage.html">MyPage</a></li>
+                </ul>
+                <p>&copy; Copyright Moneyswap.<br>All rights reserved.</p>
+            </article>
+        </section><!--//menu-warp-->
+
+        <main class="wrap bg-blue box-ft">
+            <section class="box-lr">
+                <article class="box-t">
+                    <div class="card_box">
+                        <h3>Deposit History</h3>
+                        <p>
+                            Check the tab to see history want.<br>
+                            Details can be viewed on the Deposit tab via the icon on the right side of the list.
+                        </p>
+                    </div><!--//card_box-->
+                </article>
+
+                <article class="box-tb">
+                    <ul class="tab_tit">
+                        <li><a href="javascript:;" title="now">Now</a></li>
+                        <li><a href="javascript:;" class="active" title="depo">Deposit</a></li>
+                        <li><a href="javascript:;" title="tot">Total</a></li>
+                    </ul><!--//tab_tit-->
+                    
+                    <div class="tab_box now hide">
+                        <ul class="board_filter">
+                            <li>
+                                <h2>
+                                    <p>Token <span>4</span></p>
+                                    <a href="#" class="refresh"></a>
+                                </h2>
+                            </li>
+                        </ul><!--//board_filter-->
+
+                        <ul class="deposit_history">
+                            <li>
+                                <h4>Deposit Now</h4>
+                                <div>
+                                    <h3>498,500,000</h3>
+                                    <p>
+                                        <img src="./assets/img/coin/gom2.png" alt="토큰심볼">
+                                        <span>GOM2</span>
+                                    </p>
+                                </div>
+                            </li>
+                            <li>
+                                <h4>Deposit Now</h4>
+                                <div>
+                                    <h3>33,000</h3>
+                                    <p>
+                                        <img src="./assets/img/coin/mswap.png" alt="토큰심볼">
+                                        <span>MSWAP</span>
+                                    </p>
+                                </div>
+                            </li>
+                            <li>
+                                <h4>Deposit Now</h4>
+                                <div>
+                                    <h3>120,000</h3>
+                                    <p>
+                                        <img src="./assets/img/coin/pica.png" alt="토큰심볼">
+                                        <span>PICA</span>
+                                    </p>
+                                </div>
+                            </li>
+                            <li>
+                                <h4>Deposit Now</h4>
+                                <div>
+                                    <h3>830</h3>
+                                    <p>
+                                        <img src="./assets/img/coin/wmbl.png" alt="토큰심볼">
+                                        <span>WMBL</span>
+                                    </p>
+                                </div>
+                            </li>
+                        </ul><!--//deposit_history-->
+
+                        <!-- 
+                            현재 내역이 없는 경우
+                            deposit_history 숨기고 보여주기
+                            
+                            <div class="board_listNone">
+                                <span></span>
+                                <h3>No History!</h3>
+                                <p>No registered now deposit history.</p>
+                            </div> 
+                        -->
+                    </div><!--//tab_box(now)-->
+
+                    <div class="tab_box depo">
+                        <ul class="board_filter">
+                            <li>
+                                <h2>
+                                    <p>Total <span>33</span></p>
+                                    <a href="#" class="refresh"></a>
+                                </h2>
+                            </li>
+                            <li>
+                                <div>
+                                    <h3>All</h3>
+                                    <p>
+                                        <a href="#" class="line">All</a>
+                                        <a href="#" class="line">Depositing</a>
+                                        <a href="#">Received</a> 
+                                    </p>
+                                </div>
+                            </li>
+                        </ul><!--//board_filter-->
+
+                        <ul class="board_list">
+                            <li>
+                                <p>21.10.11</p>
+                                <div>
+                                    <img src="./assets/img/coin/gom2.png">
+                                    <h3>
+                                        <p>870,000</p>
+                                        <span class="c-blue">#ERC20</span>
+                                    </h3>
+                                </div>
+                                <a href="./deposit_history_detail.html"></a>
+                            </li>
+                            <li>
+                                <p>21.08.29</p>
+                                <div>
+                                    <img src="./assets/img/coin/wmbl.png">
+                                    <h3>
+                                        <p>35,000</p>
+                                        <span class="c-yellow">#BEP20</span>
+                                    </h3>
+                                </div>
+                                <a href="./deposit_history_detail.html"></a>
+                            </li>
+                            <li>
+                                <p>21.12.07</p>
+                                <div>
+                                    <img src="./assets/img/coin/mswap.png">
+                                    <h3>
+                                        <p>90,490,000</p>
+                                        <span class="c-blue">#ERC20</span>
+                                    </h3>
+                                </div>
+                                <a href="./deposit_history_detail.html"></a>
+                            </li>
+                            <li>
+                                <p>21.03.04</p>
+                                <div>
+                                    <img src="./assets/img/coin/medicle.png">
+                                    <h3>
+                                        <p>700</p>
+                                        <span class="c-blue">#ERC20</span>
+                                    </h3>
+                                </div>
+                                <a href="./deposit_history_detail.html"></a>
+                            </li>
+                        </ul><!--//board_list-->
+
+                        <!-- 
+                            내역이 없는 경우
+                            board_list
+                            page-box 숨기고 보여주기
+                            
+                            <div class="board_listNone">
+                                <span></span>
+                                <h3>No History!</h3>
+                                <p>No registered deposit history.</p>
+                            </div> 
+                        -->
+
+                        <ol class="page-box">
+                            <li><a href="#" class="page-icon page-first">맨 처음 페이지로 가기</a></li>
+                            <li><a href="#" class="page-icon page-prev">이전 페이지로 가기</a></li>
+                            <li><a href="#" class="active">1</a></li>
+                            <li><a href="#">2</a></li>
+                            <li><a href="#">3</a></li>
+                            <li><a href="#">4</a></li>
+                            <li><a href="#">5</a></li>
+                            <li><a href="#" class="page-icon page-next">다음 페이지로 가기</a></li>
+                            <li><a href="#" class="page-icon page-last">맨 끝 페이지로 가기</a></li>
+                        </ol><!--//page-box-->
+                    </div><!--//tab_box(depo)-->
+
+                    <div class="tab_box tot hide">
+                        <ul class="board_filter">
+                            <li>
+                                <h2>
+                                    <p>Token <span>5</span></p>
+                                    <a href="#" class="refresh"></a>
+                                </h2>
+                            </li>
+                        </ul><!--//board_filter-->
+
+                        <ul class="deposit_history">
+                            <li>
+                                <h4>Deposit Total</h4>
+                                <div>
+                                    <h3>498,500,000</h3>
+                                    <p>
+                                        <img src="./assets/img/coin/gom2.png" alt="토큰심볼">
+                                        <span>GOM2</span>
+                                    </p>
+                                </div>
+                            </li>
+                            <li>
+                                <h4>Deposit Total</h4>
+                                <div>
+                                    <h3>830</h3>
+                                    <p>
+                                        <img src="./assets/img/coin/wmbl.png" alt="토큰심볼">
+                                        <span>WMBL</span>
+                                    </p>
+                                </div>
+                            </li>
+                            <li>
+                                <h4>Deposit Total</h4>
+                                <div>
+                                    <h3>33,000</h3>
+                                    <p>
+                                        <img src="./assets/img/coin/trcl.png" alt="토큰심볼">
+                                        <span>TRCL</span>
+                                    </p>
+                                </div>
+                            </li>
+                            <li>
+                                <h4>Deposit Total</h4>
+                                <div>
+                                    <h3>120,000</h3>
+                                    <p>
+                                        <img src="./assets/img/coin/pica.png" alt="토큰심볼">
+                                        <span>PICA</span>
+                                    </p>
+                                </div>
+                            </li>
+                            <li>
+                                <h4>Deposit Total</h4>
+                                <div>
+                                    <h3>830</h3>
+                                    <p>
+                                        <img src="./assets/img/coin/wmbl.png" alt="토큰심볼">
+                                        <span>WMBL</span>
+                                    </p>
+                                </div>
+                            </li>
+                        </ul><!--//deposit_history-->
+
+                        <!-- 
+                            현재 내역이 없는 경우
+                            deposit_history 숨기고 보여주기
+                            
+                            <div class="board_listNone">
+                                <span></span>
+                                <h3>No History!</h3>
+                                <p>No registered total deposit history.</p>
+                            </div> 
+                        -->
+                    </div><!--//tab_box(tot)-->
+                </article>
+            </section>
+        </main>
+    </body>
+
+    <script src="./assets/js/jquery-3.6.0.min.js"></script>
+    <script src="./assets/js/jquery-migrate-1.4.1.min.js"></script>
+    <script src="./assets/js/common.js"></script>
+    <script>
+        $(function(){
+            //tab 선택
+            $(".tab_tit").on("click", "a", function(){
+                $(".tab_tit a").removeClass("active");
+                $(this).addClass("active");
+                var tab = $(this).attr("title");
+                $(".tab_box").addClass("hide");
+                $("."+tab).removeClass("hide");
+            });
+        });
+    </script>
+</html>

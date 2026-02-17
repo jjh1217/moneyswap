@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="ko">
+    <head>
+        <meta charset="UTF-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0">
+        <meta name="format-detection" content="telephone=no, address=no, email=no">
+        <title>MoneySwap</title>
+        <link href="./assets/css/common.css" rel="stylesheet">
+        <link href="./assets/css/common_responsive.css" rel="stylesheet">
+        <link href="./assets/css/style.css" rel="stylesheet">
+        <link href="./assets/css/responsive.css" rel="stylesheet">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="crossorigin">
+        <link href="https://fonts.googleapis.com/css2?family=Carter+One&family=Roboto:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+        <link rel="shortcut icon" href="./assets/icon/favicon.ico" type="image/x-icon"/>
+    </head>
+    <body>
+        <div class="loading">
+            <div class="loading_box">
+                <span></span>
+                <p>MoneySwap</p>
+            </div>
+        </div><!--//loading-->
+
+        <header class="black">
+            <nav>
+                <a href="#" class="header-prev"></a>
+                <h2>Wallet</h2>
+                <a href="#" class="header-menu"></a>
+            </nav>
+        </header><!--//header-->
+
+        <section class="menu-warp">
+            <article class="menu-op"></article>
+            <article class="menu-box">
+                <h2>MoneySwap</h2>
+                <ul>
+                    <li><a href="./main.html">Home</a></li>
+                    <li><a href="./deposit_list.html">Deposit</a></li>
+                    <li><a href="./swap_list.html">Swap</a></li>
+                    <li><a href="./vote_choice.html">Vote</a></li>
+                    <li><a href="./notice.html">Notice</a></li>
+                    <li><a href="./mypage.html">MyPage</a></li>
+                </ul>
+                <p>&copy; Copyright Moneyswap.<br>All rights reserved.</p>
+            </article>
+        </section><!--//menu-warp-->
+
+        <form action="" autocomplete="off" class="wrap box-ftb" onkeypress="return enterBrakey(event)">
+            <section class="banner_sub">
+                <h2>MoneySwap</h2>
+            </section><!--//banner_sub-->
+
+            <section class="box-t">
+                <article class="box-lr">
+                    <div class="form-tit">
+                        <span class="wallet"></span>
+                        <h2>Check Wallet Password</h2>
+                    </div><!--//form-tit-->
+                </article>
+            </section>
+
+            <section class="box-tb">
+                <article class="box-lr">
+                    <div class="form-box">
+                        <!-- 에러상태 - form-group 에 error 클래스 추가 -->
+                        <div class="form-group user_pswWallet">
+                            <input type="password" placeholder="Wallet Password">
+                            <span class="form-view"></span>
+                        </div>
+                    </div><!--//form-box-->
+                </article>
+            </section>
+
+            <script src="https://www.google.com/recaptcha/api.js"></script>
+            <div class="g-wrap">
+                <div class="g-box">
+                    <div class="g-recaptcha" style="transform-origin: left top;" data-sitekey="6Le0cpIlAAAAAHoUI9ApWXbK7370u_RKq2jLy3OY"></div>
+                </div>
+            </div><!--//g-wrap-->
+
+            <div class="btn-box">
+                <button type="button" class="btn confirm-open">Confirm Password</button>
+            </div><!--//btn-box-->
+
+            <!-- error -->
+            <section class="error-wrap">
+                <article class="error-box">
+                    <button type="button" class="close"></button>
+                    <span></span>
+                    <h2>Error!</h2>
+                    <div>
+                        <p>omething went wrong! something went wrong!</p>
+                    </div>
+                    <button type="button" class="try">Try Again</button>
+                </article>
+            </section><!--//error-wrap-->
+
+            <!-- confirm -->
+            <section class="confirm-wrap">
+                <article class="confirm-box pass">
+                    <span></span>
+                    <h2>Please Check!</h2>
+                    <p>Is the information you entered a definite input value?</p>
+                    <div class="confirm-btn">
+                        <button type="button" class="confirm-cancel">Cancel</button>
+                        <button type="button" class="confirm-done">Done</button>
+                    </div>
+                </article>
+
+                <article class="confirm-box gate">
+                    <span class="warning"></span>
+                    <h2>Check Again!</h2>
+                    <p></p>
+                    <div class="confirm-btn full">
+                        <span class="confirm-done">Done</span>
+                    </div>
+                </article>
+            </section><!--//error-wrap-->
+        </form>
+    </body>
+
+    <script src="./assets/js/jquery-3.6.0.min.js"></script>
+    <script src="./assets/js/jquery-migrate-1.4.1.min.js"></script>
+    <script src="./assets/js/common.js"></script>
+</html>

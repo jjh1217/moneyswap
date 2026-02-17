@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1024" height="260" viewBox="0 0 1024 260">
+  <defs>
+    <clipPath id="clip-path">
+      <rect id="사각형_72" data-name="사각형 72" width="1024" height="260" fill="none"/>
+    </clipPath>
+  </defs>
+  <g id="dot_main" clip-path="url(#clip-path)">
+    <g id="dot_line" data-name="dot line" transform="translate(0.513 -1.934)" opacity="0.3">
+      <g id="타원_4" data-name="타원 4" transform="translate(433.487 55.934)" fill="none" stroke="#1f4392" stroke-linecap="round" stroke-width="2" stroke-dasharray="7 7">
+        <ellipse cx="70" cy="68" rx="70" ry="68" stroke="none"/>
+        <ellipse cx="70" cy="68" rx="69" ry="67" fill="none"/>
+      </g>
+      <path id="패스_3" data-name="패스 3" d="M0,174.867c5.937,0,203.357,77.187,454.212-68.28" transform="translate(0 64.639)" fill="none" stroke="#1f4392" stroke-linecap="round" stroke-width="2" stroke-dasharray="7 7"/>
+      <path id="패스_4" data-name="패스 4" d="M0,68.28c5.937,0,203.357,77.187,454.212-68.28" transform="translate(1013.682 135.732) rotate(-173.976)" fill="none" stroke="#1f4392" stroke-linecap="round" stroke-width="2" stroke-dasharray="7 7"/>
+    </g>
+  </g>
+</svg>

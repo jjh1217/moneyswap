@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="ko">
+    <head>
+        <meta charset="UTF-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0">
+        <meta name="format-detection" content="telephone=no, address=no, email=no">
+        <title>MoneySwap</title>
+        <link href="./assets/css/common.css" rel="stylesheet">
+        <link href="./assets/css/common_responsive.css" rel="stylesheet">
+        <link href="./assets/css/style.css" rel="stylesheet">
+        <link href="./assets/css/responsive.css" rel="stylesheet">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="crossorigin">
+        <link href="https://fonts.googleapis.com/css2?family=Carter+One&family=Roboto:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+        <link rel="shortcut icon" href="./assets/icon/favicon.ico" type="image/x-icon"/>
+    </head>
+    <body>
+        <div class="loading">
+            <div class="loading_box">
+                <span></span>
+                <p>MoneySwap</p>
+            </div>
+        </div><!--//loading-->
+        
+        <header class="black blue">
+            <nav>
+                <a href="#" class="header-prev"></a>
+                <h2>Withdraw</h2>
+                <a href="#" class="header-menu"></a>
+            </nav>
+        </header><!--//header-->
+
+        <section class="menu-warp">
+            <article class="menu-op"></article>
+            <article class="menu-box">
+                <h2>MoneySwap</h2>
+                <ul>
+                    <li><a href="./main.html">Home</a></li>
+                    <li><a href="./deposit_list.html">Deposit</a></li>
+                    <li><a href="./swap_list.html">Swap</a></li>
+                    <li><a href="./vote_choice.html">Vote</a></li>
+                    <li><a href="./notice.html">Notice</a></li>
+                    <li><a href="./mypage.html" class="active">MyPage</a></li>
+                </ul>
+                <p>&copy; Copyright Moneyswap.<br>All rights reserved.</p>
+            </article>
+        </section><!--//menu-warp-->
+
+        <main class="wrap bg-blue box-ft">
+            <section class="box-lr">
+                <article class="box-t">
+                    <div class="card_box">
+                        <h3>ERC20 Withdraw History</h3>
+                        <p>
+                            If you want to see the withdraw detail, Please click the icon on the right.
+                        </p>
+                    </div><!--//card_box-->
+                </article>
+
+                <article class="box-tb">
+                    <ul class="tab_tit">
+                        <li><a href="javascript:;" class="active c-blue">ERC20</a></li>
+                        <li><a href="./withdraw_bep_history.html">BEP20</a></li>
+                    </ul><!--//tab_tit-->
+                    
+                    <div class="tab_box">
+                        <ul class="board_filter">
+                            <li>
+                                <h2>
+                                    <p>Total <span>33</span></p>
+                                    <a href="#" class="refresh"></a>
+                                </h2>
+                            </li>
+                            <li>
+                                <div>
+                                    <h3>All</h3>
+                                    <p>
+                                        <a href="#" class="line">All</a>
+                                        <a href="#">Latest</a> 
+                                    </p>
+                                </div>
+                            </li>
+                        </ul><!--//board_filter-->
+
+                        <ul class="board_list">
+                            <li>
+                                <p>21.12.07</p>
+                                <div>
+                                    <img src="./assets/img/coin/mswap.png">
+                                    <h3>
+                                        <p>90,490,000</p>
+                                        <span>#Processing</span>
+                                    </h3>
+                                </div>
+                                <a href="./withdraw_erc_historyDetail.html"></a>
+                            </li>
+                            <li>
+                                <p>21.10.11</p>
+                                <div>
+                                    <img src="./assets/img/coin/gom2.png">
+                                    <h3>
+                                        <p>870,000</p>
+                                        <span class="c-blue">#Done</span>
+                                    </h3>
+                                </div>
+                                <a href="./withdraw_erc_historyDetail.html"></a>
+                            </li>
+                            <li>
+                                <p>21.08.29</p>
+                                <div>
+                                    <img src="./assets/img/coin/trcl.png">
+                                    <h3>
+                                        <p>35,000</p>
+                                        <span class="c-red">#Cancel</span>
+                                    </h3>
+                                </div>
+                                <a href="./withdraw_erc_historyDetail.html"></a>
+                            </li>
+                            <li>
+                                <p>21.03.04</p>
+                                <div>
+                                    <img src="./assets/img/coin/medicle.png">
+                                    <h3>
+                                        <p>700</p>
+                                        <span class="c-blue">#Done</span>
+                                    </h3>
+                                </div>
+                                <a href="./withdraw_erc_historyDetail.html"></a>
+                            </li>
+                        </ul><!--//board_list-->
+
+                        <!-- 
+                            내역이 없는 경우
+                            board_list
+                            page-box 숨기고 보여주기
+                            
+                            <div class="board_listNone">
+                                <span></span>
+                                <h3>No History!</h3>
+                                <p>No registered Withdraw history.</p>
+                            </div> 
+                        -->
+
+                        <ol class="page-box">
+                            <li><a href="#" class="page-icon page-first">맨 처음 페이지로 가기</a></li>
+                            <li><a href="#" class="page-icon page-prev">이전 페이지로 가기</a></li>
+                            <li><a href="#" class="active">1</a></li>
+                            <li><a href="#">2</a></li>
+                            <li><a href="#">3</a></li>
+                            <li><a href="#">4</a></li>
+                            <li><a href="#">5</a></li>
+                            <li><a href="#" class="page-icon page-next">다음 페이지로 가기</a></li>
+                            <li><a href="#" class="page-icon page-last">맨 끝 페이지로 가기</a></li>
+                        </ol><!--//page-box-->
+                    </div><!--//tab_box-->
+                </article>
+            </section>
+        </main>
+    </body>
+
+    <script src="./assets/js/jquery-3.6.0.min.js"></script>
+    <script src="./assets/js/jquery-migrate-1.4.1.min.js"></script>
+    <script src="./assets/js/common.js"></script>
+</html>
